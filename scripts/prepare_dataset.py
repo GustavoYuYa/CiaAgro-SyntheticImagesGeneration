@@ -1,3 +1,8 @@
+"""
+This script create the splits with the desired sizes (100, 300, 500, 700,1000) of the images from the targeted classes.
+The splits / files created do not contain the images itself, it saves the path for the images selected.
+"""
+
 from utils.seed import set_seed
 
 from pathlib import Path
