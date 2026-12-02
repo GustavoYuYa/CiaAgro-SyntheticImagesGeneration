@@ -3,8 +3,12 @@ outputs/
 
 # Checkpoints
 checkpoints/
+checkpoints_v2/
 *.pt
 
 # Enviroment
 __pycache__/
 .ipynb_checkpoints/
+
+# Train images
+train_imgs_folder/
