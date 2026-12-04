@@ -25,7 +25,6 @@ def main():
 
     parser.add_argument("--split-metadata", type=Path, required=True)
     parser.add_argument("--split-save", type=Path, required=True)
-    parser.add_argument("--dataset-root", type=Path, default=Path("C:/GitHub_CiaAgro/dataset_huggingface"))
 
     args = parser.parse_args()
 
@@ -38,8 +37,7 @@ def main():
 
     for _, line in train_metadata.iterrows():
 
-        rel_path = line["path"]
-        path = os.path.join(Path(args.dataset_root), Path(rel_path))
+        path = line["path"]
 
         if (line["label"] == 0):
              md.append(path)
@@ -84,3 +82,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    

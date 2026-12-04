@@ -20,11 +20,11 @@ def main():
         description="DDPM model training"
     )
 
-    parser.add_argument("--dataset-root", type=Path, default=Path(r"D:\CiaAgro2026\dataset_huggingface\filtered_cropped_images\Normal"))
+    parser.add_argument("--dataset-root", type=Path, default=Path(r"D:\CiaAgro2026\dataset_huggingface"))
     parser.add_argument("--split-root", type=Path, default=Path(r"D:\CiaAgro2026\CiaAgro-SyntheticImagesGeneration\trainset_split"))
     parser.add_argument("--save-models", type=Path, default=Path(r"D:\CiaAgro2026\CiaAgro-SyntheticImagesGeneration\checkpoints_v2"))
     # Alterar o endereço default de train-folder
-    parser.add_argument("--train-folder", type=Path, default=Path(r"C:\GitHub_CiaAgro\DDPM-ImageGeneration\train_imgs_folder"))
+    parser.add_argument("--train-folder", type=Path, default=Path(r"D:\CiaAgro2026\CiaAgro-SyntheticImagesGeneration\train_imgs_folder"))
     parser.add_argument("--config", type=Path, default=Path("configs/ddpm.yaml"))
     args = parser.parse_args()
 
